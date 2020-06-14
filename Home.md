@@ -1,4 +1,5 @@
 Hoe wij de theorie uit de game-lessen hebben gebruikt
+
 Wij hebben bij het ontwerpen van onze game zo veel mogelijk nagedacht over de balans en waaraan onze game moest voldoen. Dit hebben wij op meerdere punten gedaan. Uit de gametheorie lessen hebben wij gelet op uitdaging, geluk, complexiteit en eerlijkheid.
 
 Ten eerste hebben wij nagedacht over hoe wij de speler het beste konden uitdagen bij ons spel. Zoals we hebben geleerd is het voor een leuke game nodig dat de moeilijkheidsgraad steeds omhoog gaat. Dit hebben wij toegepast in onze game. Hoe verder je komt bij ons spel, hoe sneller het balletje beweegt. Dit maakt het moeilijker voor de speler om het balletje terug te kaatsen en om dus een steeds hogere score te halen. Daarnaast hebben wij de game zo ontworpen dat de speler het balletje moet terugkaatsen met een steeds kleiner poppetje, waardoor ons spel ook weer steeds moeilijker wordt.
